@@ -1,0 +1,454 @@
+State,City,Local_Site_Name,Latitude,Longitude
+Alabama,Birmingham,North Birmingham,33.553056,-86.815
+Alabama,Birmingham,Arkadelphia/Near Road,33.52142749,-86.844112
+Arizona,Buckeye,BUCKEYE,33.36985,-112.62068
+Arizona,Phoenix,WEST PHOENIX,33.48378,-112.14256
+Arizona,Phoenix,CENTRAL PHOENIX,33.45797,-112.04659
+Arizona,Phoenix,Thirty-Third,33.46173,-112.12796
+Arizona,Phoenix,Eastwood,33.41046,-112.00264
+Arizona,Phoenix,JLG SUPERSITE,33.503833,-112.095767
+Arizona,Tucson,22ND & CRAYCROFT,32.2044107,-110.878067
+Arizona,Tucson,CHILDREN'S PARK NCore,32.29515,-110.9823
+Arizona,Tucson,Ted Walker Park,32.194671,-111.033167
+Arkansas,Marion,MARION,35.19728763,-90.19314077
+Arkansas,North Little Rock,PARR,34.7561888,-92.28129586
+California,Alpine,Alpine,32.842318,-116.768293
+California,Anaheim,Anaheim,33.83062,-117.93845
+California,Anaheim,Anaheim Near-Road,33.819305,-117.918759
+California,Arden-Arcade,Sacramento-Del Paso Manor,38.613779,-121.368014
+California,Atascadero,Atascadero,35.49453,-120.66617
+California,Bakersfield,Bakersfield-California,35.356615,-119.062613
+California,Bakersfield,Bakersfield-Muni,35.331612,-118.999961
+California,Bakersfield,Bakersfield-Westwind,35.37695278,-119.0438889
+California,Banning,Banning Airport,33.92086,-116.85841
+California,Barstow,Barstow,34.89405,-117.02471
+California,Berkely,Berkeley- Aquatic Park,37.864767,-122.302741
+California,Bethel Island,Bethel Island,38.006311,-121.641918
+California,Calexico,Calexico-Ethel Street,32.67618,-115.48307
+California,Camp Pendleton South,Camp Pendleton,33.217046,-117.396249
+California,Capitan,Los Flores Canyon #1,34.48974,-120.04692
+California,Carpinteria,Carpinteria,34.403052,-119.457914
+California,Chico,Chico-East Avenue,39.76168,-121.84047
+California,Chula Vista,Chula Vista,32.631242,-117.059088
+California,Clovis,Clovis-Villa,36.819449,-119.716433
+California,Compton,Compton,33.901389,-118.205
+California,Concord,Concord,37.936013,-122.026154
+California,Davis,Davis-UCD Campus,38.53445,-121.7734
+California,Edison,Edison,35.345607,-118.851825
+California,El Cajon,El Cajon - Lexington Elementary School,32.789565,-116.944308
+California,El Centro,El Centro-9th Street,32.79222,-115.56306
+California,El Rio,El Rio-Rio Mesa School #2,34.25239,-119.143182
+California,Elk Grove,Elk Grove-Bruceville,38.302591,-121.420838
+California,Eureka,Jacobs,40.77678,-124.17949
+California,Folsom,Folsom-Natoma St.,38.683304,-121.164457
+California,Fontana,Fontana,34.10002,-117.49201
+California,Fresno,Fresno-Drummond,36.705474,-119.741332
+California,Fresno,Fresno - Garland,36.78538,-119.77321
+California,Fresno,Fresno-Sky Park,36.841592,-119.874739
+California,Fresno,Fresno-Foundry,36.710833,-119.7775
+California,Glendora,Glendora,34.14435,-117.85036
+California,Hanford,Hanford-Irwin,36.31567,-119.643447
+California,La Habra,La Habra,33.92513,-117.95264
+California,Lake Elsinore,Lake Elsinore,33.67649,-117.33098
+California,Lancaster,Lancaster - Fairgrounds,34.725389,-118.178601
+California,Livermore,Livermore,37.687526,-121.784217
+California,Livermore,Livermore Portola,37.68975,-121.77155
+California,Lompoc,Lompoc HSP,34.725352,-120.428717
+California,Lompoc,Lompoc H Street,34.63782,-120.4575
+California,Long Beach,Long Beach-Route 710 Near Road,33.859662,-118.200707
+California,Los Angeles,Los Angeles-North Main Street,34.06659,-118.22688
+California,Los Angeles,Los Angeles-North Main Street,34.06659,-118.22688
+California,Los Angeles,North Hollywood (NOHO),34.181977,-118.363036
+California,Los Padres National Forest,Paradise Road,34.54166,-119.79146
+California,Madera,Madera-Pump Yard,36.867125,-120.010158
+California,Merced,Merced-Coffee,37.281853,-120.433671
+California,Mira Loma,Mira Loma (Van Buren),33.99636,-117.4924
+California,Nipomo,Nipomo Regional Park (NRP),35.03146,-120.50103
+California,Oakland,Oakland,37.743065,-122.169935
+California,Oakland,Oakland West,37.814781,-122.282347
+California,Oakland,Laney College,37.793624,-122.263376
+California,Ontario,Ontario Near Road (Etiwanda),34.06812,-117.52579
+California,Ontario,Ontario-Route 60 Near Road,34.030833,-117.61722
+California,Otay Mesa,Donovan,32.578165,-116.921374
+California,Palm Springs,Palm Springs,33.85275,-116.54101
+California,Parlier,Parlier,36.597442,-119.503659
+California,Pasadena,Pasadena,34.1326,-118.1272
+California,Pechanga,Pechanga,33.447867,-117.088649
+California,Pico Rivera,Pico Rivera #2,34.01029,-118.0685
+California,Pleasanton,Pleasanton - Owens Ct,37.701222,-121.903019
+California,Pomona,Pomona,34.06703,-117.7514
+California,Redwood City,Redwood City,37.482934,-122.20337
+California,Reseda,Reseda,34.19925,-118.53276
+California,Roseville,Roseville-N Sunrise Ave,38.74643,-121.26498
+California,Rubidoux,Rubidoux,33.99958,-117.41601
+California,Rubidoux,Rubidoux,33.99958,-117.41601
+California,Sacramento,Sacramento-1309 T Street,38.56844,-121.49311
+California,Sacramento,Sacramento-Bercut Drive,38.593322,-121.503795
+California,Salinas,Salinas 3,36.694261,-121.623271
+California,San Bernardino,San Bernardino,34.106678,-117.274063
+California,San Diego,San Diego - Kearny Villa Rd.,32.845709,-117.123964
+California,San Diego,San Diego -Rancho Carmel Drive,32.985428,-117.082198
+California,San Diego,San Ysidro,32.552824,-117.047345
+California,San Diego,San Diego - Sherman Elementary School,32.710177,-117.142665
+California,San Francisco,San Francisco,37.765946,-122.399044
+California,San Jose,San Jose - Jackson,37.348497,-121.894898
+California,San Jose,San Jose - Knox Avenue,37.338135,-121.849783
+California,San Pablo,San Pablo,37.9604,-122.356811
+California,San Rafael,San Rafael,37.97231,-122.520004
+California,San Ramon,San Ramon,37.743649,-121.934188
+California,Santa Clarita,Santa Clarita,34.38344,-118.5284
+California,Searles Valley,Trona - Athol/Telescope #2,35.77446,-117.3721
+California,Sebastopol,Sebastopol,38.403765,-122.818294
+California,Shafter,Shafter,35.50358709,-119.2726062
+California,Signal Hill,Signal Hill (LBSH),33.793713,-118.171019
+California,Simi Valley,Simi Valley-Cochran Street,34.276316,-118.683685
+California,Stockton,Stockton - University Park,37.961578,-121.281414
+California,Tracy,Tracy-Airport,37.682635,-121.442495
+California,Turlock,Turlock,37.488317,-120.836008
+California,Vallejo,Vallejo,38.102507,-122.237976
+California,Victorville,Victorville-Park Avenue,34.51096111,-117.32554
+California,Visalia,Visalia-W. Ashland Avenue,36.30815,-119.3129
+California,West Los Angeles,West Los Angeles,34.05111,-118.45636
+California,Yuba City,Yuba City,39.13877254,-121.618549
+Colorado,Archuleta County,Archuleta County,37.205862,-107.254118
+Colorado,Battlement Mesa,Battlement Mesa,39.43806,-108.02611
+Colorado,Bayfield,,37.30389,-107.484167
+Colorado,Denver,DENVER - CAMP,39.751184,-104.987625
+Colorado,Denver,La Casa,39.77949,-105.00518
+Colorado,Denver,I-25,39.73217,-105.0153
+Colorado,Denver,Globeville,39.7861,-104.9886
+Colorado,Glenwood Springs,Vogelaar Park,39.5464,-107.3286
+Colorado,Hebron,Hebron,40.5506,-106.385
+Colorado,Ignacio,UTE 1,37.13678,-107.62863
+Colorado,Jefferson County,ROCKY FLATS-N,39.912799,-105.188587
+Colorado,La Plata County,UTE 3,37.10258,-107.870219
+Colorado,La Salle,La Salle Tower,40.2614,-104.70645
+Colorado,Meeker,,39.8723,-108.2183
+Colorado,Rangely,Rangely,40.086944,-108.761389
+Colorado,Welby,Welby,39.838119,-104.94984
+Connecticut,East Hartford,McAuliffe Park,41.784722,-72.631667
+Connecticut,Hartford,Huntley Place-Hartford,41.771444,-72.679923
+Connecticut,New Haven,Criscuolo Park-New Haven,41.3014,-72.902871
+Connecticut,Westport,Sherwood Island Connector,41.118333,-73.336667
+Country Of Mexico,Mexicali,AT UABC,32.62922544,-115.4477688
+Country Of Mexico,Mexicali,COBACH,32.63367105,-115.5049948
+Country Of Mexico,Rosarito,EAST END OF PEDRO MORENO SCHOOL IN ROSARITO,32.34339569,-117.0555798
+Country Of Mexico,Tijuana,CROSS STREETS CAL DEL TECNOLOGICO & CHAPULTEPEC,32.52505821,-116.9858565
+Country Of Mexico,Tijuana,ON STATE SCHOOL #44,32.49839211,-116.9775229
+Country Of Mexico,Tijuana,TRAILER ON CAMPUS OF INDUSTRIAL TECH HIGH SCHOOL,32.5000578,-117.1175287
+Country Of Mexico,Tijuana,CORNER OF PASEO MORELOS S/N & CALLE RIO LERMA,32.57506126,-116.6191837
+Delaware,Wilmington,MLK  CORNER OF MLK BLVD AND JUSTISON ST,39.739462,-75.557554
+District Of Columbia,Washington,RIVER TERRACE,38.895572,-76.958072
+District Of Columbia,Washington,MCMILLAN  NCore-PAMS,38.921847,-77.013178
+District Of Columbia,Washington,MCMILLAN  NCore-PAMS,38.921847,-77.013178
+District Of Columbia,Washington,Takoma Rec Center,38.970092,-77.016715
+District Of Columbia,Washington,Near Road,38.89477,-76.953426
+Florida,Jacksonville,Kooker Park,30.356339,-81.635396
+Florida,Jacksonville,Pepsi Place,30.262778,-81.606833
+Georgia,Atlanta,NR-285,33.69864284,-84.27261363
+Georgia,Atlanta,NR-GA Tech,33.7784,-84.3914
+Georgia,Gerogia's Fifth Congressional Disctrict,South DeKalb,33.6878,-84.2905
+Idaho,West Boise,Meridian - St. Luke's,43.600699,-116.347853
+Illinois,Chicago,COM ED MAINTENANCE BLDG,41.75139998,-87.71348815
+Illinois,Chicago,Kennedy Near Road 2,41.920009,-87.672995
+Illinois,Cicero,COOK COUNTY TRAILER,41.85524313,-87.7524697
+Illinois,East Saint Louis,IEPA-RAPS TRAILER,38.61203448,-90.16047663
+Illinois,Lansing,Kingery Near Road #1,41.57861962,-87.55740607
+Illinois,Nilwood,IEPA TRAILER,39.39607533,-89.80973892
+Illinois,Northbrook,NORTHBROOK WATER PLANT,42.13999619,-87.79922692
+Illinois,Schiller Park,IEPA TRAILER,41.96519348,-87.87626473
+Indiana,Evansville,Evansville- Buena Vista,38.013333,-87.577222
+Indiana,Gary,Gary-IITRI/ 1219.5 meters east of Tennessee St.- old ammuntion bunker,41.60666232,-87.30494332
+Indiana,Indianapolis (Remainder),Indpls- Washington Park/  in parking lot next to police station,39.810833,-86.114444
+Indiana,Indianapolis (Remainder),Indpls.- I 70,39.78793305,-86.13087959
+Indiana,South Bend,South Bend-Shields Dr.,41.69666041,-86.214722
+Iowa,Davenport,DAVENPORT,41.53001062,-90.58761081
+Iowa,Des Moines,CARPENTER,41.603159,-93.643118
+Iowa,Des Moines Township,LAKE SUGEMA STATE PARK II,40.695078,-92.006318
+Kansas,Ellis,CEDAR BLUFF,38.770081,-99.763424
+Kansas,Kansas City,JFK,39.117219,-94.635605
+Kansas,London ,PECK,37.47689,-97.366399
+Kansas,Tioga,CHANUTE,37.67696,-95.47594
+Kansas,Wichita,WICHITA HD,37.702066,-97.314847
+Kentucky,Ashland,ASHLAND PRIMARY (FIVCO),38.45934,-82.64041
+Kentucky,Highland Heights,NORTHERN KENTUCKY UNIVERSITY (NKU),39.021881,-84.47445
+Kentucky,Lexington-Fayette (corporate name for Lexington),LEXINGTON PRIMARY,38.06503,-84.49761
+Kentucky,Louisville,CANNONS LANE,38.22876,-85.65452
+Kentucky,Louisville,Durrett Lane (Near Road),38.1936,-85.7119
+Kentucky,Paducah,Paducah Transit,37.08727,-88.60801
+Louisiana,Baton Rouge,Capitol,30.461981,-91.179219
+Louisiana,Baton Rouge,Port Allen,30.500642,-91.213556
+Louisiana,Crescent,Bayou Plaquemine,30.22125458,-91.31541823
+Louisiana,French Settlement,French Settlement,30.31540627,-90.81138272
+Louisiana,Geismar,Dutchtown,30.22965265,-90.9656281
+Louisiana,Kenner,Kenner,30.04123773,-90.27282584
+Louisiana,New Orleans,I-610,29.996013,-90.11819
+Louisiana,Westlake (RR name West Lake),Westlake,30.26260412,-93.28508427
+Louisiana,Zachary,Pride,30.700895,-91.056068
+Maine,Portland,PDO - Portland Deering Oaks,43.660246,-70.268965
+Maine,Presque Isle,MICMAC HEALTH DEPARTMENT,46.696431,-68.033006
+Maryland,Baltimore,Lake Montebello,39.33746,-76.58905
+Maryland,Baltimore,Lake Montebello,39.33746,-76.58905
+Maryland,Beltsville,HU-Beltsville,39.055277,-76.878333
+Maryland,Essex,Essex,39.310833,-76.474444
+Maryland,Grantsville,Piney Run,39.70595,-79.012
+Maryland,Lochearn,Baltimore County Near Road,39.371679,-76.746814
+Maryland,North Laurel,Howard County Near Road,39.14313,-76.84611
+Massachusetts,Boston,BOSTON KENMORE SQ,42.34887271,-71.09716279
+Massachusetts,Boston,DUDLEY SQUARE ROXBURY,42.3295,-71.0826
+Massachusetts,Boston,VON HILLERN ST,42.325186,-71.056061
+Massachusetts,Chelmsford (Chelmsford Center),ChelmsfordNR,42.61208468,-71.30698641
+Massachusetts,Chicopee,WESTOVER AFB,42.19438047,-72.5551117
+Massachusetts,Lynn,LYNN WATER TREATMENT PLANT,42.47464214,-70.97081559
+Massachusetts,Milton,BLUE HILL OBSERVATORY,42.21177389,-71.1139705
+Massachusetts,Pittsfield,,42.45229931,-73.23964825
+Massachusetts,Springfield,,42.12022919,-72.58450323
+Massachusetts,Ware (census name for Ware Center),QUABBIN RES,42.29849268,-72.33407864
+Massachusetts,Weymouth,,42.241229,-70.963346
+Massachusetts,Worcester,WORCESTER SUMMER STREET,42.26395458,-71.79432225
+Michigan,Detroit,DETROIT-SOUTHWEST (DET-SW),42.302778,-83.106667
+Michigan,Detroit,East 7 Mile,42.43084042,-83.00013754
+Michigan,Detroit,ELIZA-NR,42.38599805,-83.26618866
+Michigan,Detroit,DP4th - Detroit Police 4th Precinct (GHIB),42.312158,-83.091943
+Michigan,Detroit,TRINITY ST MARKS - Gordy Howe International Bridge (GHIB),42.295824,-83.129431
+Michigan,Detroit,Military Park (GHIB),42.312078,-83.103469
+Michigan,Detroit,Stellantis-FCA Mack Avenue Assembly Plant Fiat Chrylser Automobiles,42.388405,-82.979793
+Michigan,Grand Rapids,GR-MONROE,42.984173,-85.671339
+Michigan,Lansing,LANSING / FILLEY STREET,42.76138,-84.562867
+Michigan,Roscommon Township,LOCATED ABOUT 1/4 MILE WEST OF SITE,44.31055542,-84.89186532
+Minnesota,Blaine,Anoka County Airport,45.13767954,-93.20761498
+Minnesota,Blaine,Anoka County Airport,45.13767954,-93.20761498
+Minnesota,Lakeville,Near Road I-35,44.706123,-93.285803
+Minnesota,Minneapolis,Near Road I-35/I-94,44.965242,-93.254759
+Minnesota,Rosemount,Flint Hills Refinery 420,44.76323,-93.03255
+Minnesota,Rosemount,Flint Hills Refinery 423,44.77553,-93.06299
+Minnesota,Virginia,Virginia City Hall,47.523355,-92.536305
+Mississippi,Pascagoula,Pascagoula,30.37828672,-88.53392961
+Missouri,Bridgeton,Rider Trail,38.75264,-90.44884
+Missouri,Florida,MTSP,39.47497615,-91.78899098
+Missouri,Kansas City,Troost,39.10468637,-94.57078959
+Missouri,St. Louis,Blair Street,38.65642894,-90.19834827
+Missouri,St. Louis,Forest Park,38.63114,-90.28115
+Montana,Lambert High School District,Sidney 201,47.8679,-104.6769444
+Montana,Lewiston,Lewistown,47.048537,-109.455315
+Montana,Miles City,Miles City - Pines Hills,46.41138889,-105.8127778
+Montana,Not in a city,,45.66805243,-106.5194663
+Montana,Not in a city,,45.60305267,-106.4647445
+Montana,Not in a city,,45.64832821,-106.5572472
+Montana,West Yellowstone,West Yellowstone Park Ent #2,44.657014,-111.089618
+Nevada,Las Vegas,Joe Neal,36.270592,-115.238282
+Nevada,Las Vegas,Sunrise Acres,36.163962,-115.11393
+Nevada,Las Vegas,Rancho & Teddy,36.139707,-115.175654
+Nevada,Las Vegas,Casino Center,36.174365,-115.13977
+Nevada,North Las Vegas,Walnut Community Center,36.214465,-115.091437
+Nevada,Reno,Reno4,39.52193333,-119.7954
+Nevada,Sunrise Manor,Jerome Mack-NCore,36.141875,-115.078742
+New Hampshire,Londonderry,MOOSEHILL SCHOOL,42.862531,-71.38014
+New Jersey,Bayonne,Bayonne,40.67025,-74.126081
+New Jersey,Camden,Camden Spruce Street,39.934559,-75.125219
+New Jersey,Chester,Chester,40.787628,-74.676301
+New Jersey,East Brunswick (Township of),Rutgers University,40.462182,-74.429439
+New Jersey,Elizabeth,Elizabeth Lab,40.64144,-74.208365
+New Jersey,Fort Lee,Fort Lee Near Road,40.85355,-73.96618
+New Jersey,Jersey City,Jersey City,40.731645,-74.066308
+New Jersey,Knowlton (Township of),Columbia,40.92458,-75.067815
+New Jersey,Millville,Millville,39.422273,-75.025204
+New Mexico,Albuquerque,DEL NORTE HIGH SCHOOL,35.1343,-106.5852
+New Mexico,Albuquerque,San Jose,35.063569,-106.647503
+New Mexico,Bloomfield,1ZB Bloomfield,36.74222694,-107.9775667
+New Mexico,Carlsbad,5ZR ON BLM LAND BORDERING RESIDENTIAL AREA OUTSIDE CARLSBAD CITY LIM,32.38011762,-104.2627263
+New Mexico,Hobbs,5ZS Hobbs Jefferson,32.726656,-103.122917
+New Mexico,Nageezi,Chaco Culture NHP - Radio Repeater,36.035,-107.904167
+New Mexico,Navajo Dam,,36.80973516,-107.6521917
+New Mexico,Santa Teresa,6ZN Santa Teresa,31.78788495,-106.6833245
+New Mexico,Shiprock,Dine College GIS Lab,36.8071,-108.69523
+New Mexico,South Valley,SOUTH VALLEY,35.01708,-106.65739
+New Mexico,Sundland Park,6ZM Desert View,31.79621812,-106.5844338
+New Mexico,Waterflow,1H Substation,36.79666715,-108.4731384
+New York,Akwesasne,Y001,44.980577,-74.695005
+New York,Buffalo,BUFFALO,42.87690667,-78.80952601
+New York,Cheektowaga,Buffalo Near-Road,42.92110728,-78.76582533
+New York,New York,IS 52,40.816,-73.902
+New York,New York,PFIZER LAB SITE,40.8679,-73.87809
+New York,New York,QUEENS COLLEGE 2,40.73614,-73.82153
+New York,New York,Queens College Near Road,40.739264,-73.817694
+New York,Old Field,Flax Pond,40.961017,-73.139046
+New York,Rochester,Rochester Near-Road,43.14501268,-77.55728026
+North Carolina,Cedar Fork,Triple Oak,35.8652,-78.8197
+North Carolina,Charlotte,Garinger High School,35.2401,-80.785683
+North Carolina,Charlotte,Remount,35.213171,-80.874084
+North Carolina,Charlotte,Equipment Dr,35.278292,-80.796996
+North Carolina,Gaston,Northampton County,36.511708,-77.655389
+North Carolina,Raleigh,Millbrook School,35.856111,-78.574167
+North Carolina,Rockwell,Rockwell,35.551868,-80.395039
+North Carolina,Winston-Salem,Hattie Avenue,36.11094,-80.224501
+North Dakota,Beulah,BEULAH NORTH,47.298611,-101.766944
+North Dakota,Bismarck,BISMARCK RESIDENTIAL,46.825425,-100.76821
+North Dakota,Dunn Center,Lake Ilo,47.342423,-102.645864
+North Dakota,Fargo,FARGO NW,46.933754,-96.85535
+North Dakota,Hannover,HANNOVER,47.185833,-101.428056
+North Dakota,Not in a city,TRNP-NU,47.5812,-103.2995
+North Dakota,Ryder,Ryder,47.940861,-101.571583
+North Dakota,Vanville,LOSTWOOD NWR,48.64193,-102.4018
+Ohio,Cincinnati,Taft NCore PAMS,39.12886,-84.50404
+Ohio,Cincinnati,Cincinnati Near Road,39.146025,-84.538375
+Ohio,Cleveland,GT Craig NCore PAMS,41.492117,-81.678449
+Ohio,Columbus,Fairgrounds,40.002707,-82.994424
+Ohio,Columbus,Smoky Row Near Road,40.11107,-83.065415
+Ohio,Shadyside,Shadyside,39.9679,-80.7464
+Ohio,Warrensville Heights,Cleveland Near Road,41.44013,-81.494833
+Oklahoma,Oklahoma City,Near Road,35.50306969,-97.57798097
+Oklahoma,Oklahoma City,OKC NORTH,35.614131,-97.475083
+Oklahoma,Roland,,35.40814,-94.524413
+Oklahoma,Tulsa,NORTH TULSA - FIRE STATION#24,36.204902,-95.976537
+Oregon,Portland,Portland - SE Lafayette,45.496641,-122.602877
+Oregon,Tualatin,Tualatin Bradbury Court (TBC) - Near Road Site,45.3992,-122.7455
+Pennsylvania,Arendtsville,Arendtsville,39.92002011,-77.30968017
+Pennsylvania,Beaver Falls,Beaver Falls,40.74779586,-80.31644171
+Pennsylvania,Charleroi,,40.146667,-79.902222
+Pennsylvania,Chester,Chester,39.835556,-75.3725
+Pennsylvania,Erie,Erie,42.14175,-80.038611
+Pennsylvania,Freemansburg,LAT/LON POINT IS CENTER OF TRAILER,40.628056,-75.341111
+Pennsylvania,Gleason,PENN STATE OZONE MONITORING SITE,41.644722,-76.939167
+Pennsylvania,Harrison Township,Harrison,40.6174879,-79.72766396
+Pennsylvania,Johnstown,Johnstown,40.309722,-78.915
+Pennsylvania,Marcellus,Marcellus,40.268963,-80.243995
+Pennsylvania,Philadelphia,North East Waste (NEW),39.991389,-75.080833
+Pennsylvania,Philadelphia,Torresdale Station,40.054171,-74.985166
+Pennsylvania,Philadelphia,Car-Barn Montgomery I -76,39.988842,-75.207205
+Pennsylvania,Pittsburgh,Lawrenceville,40.46542033,-79.96075745
+Pennsylvania,Scranton,Scranton,41.442778,-75.623056
+Pennsylvania,State College,State College,40.811389,-77.877028
+Pennsylvania,Towanda,Towanda,41.705226,-76.512726
+Pennsylvania,Uniontown,Uniontown,39.917663,-79.805499
+Pennsylvania,Wilkinsburg,Parkway East Near-Road,40.43743,-79.863572
+Pennsylvania,York,A421330008LAT/LON POINT AT CORNER OF TRAILER,39.965278,-76.699444
+Rhode Island,Cranston,Near road (moved from Providence; Par/Hayes),41.771987,-71.427881
+Rhode Island,East Providence, FRANCIS SCHOOL East Providence,41.841039,-71.36097
+Rhode Island,East Providence, FRANCIS SCHOOL East Providence,41.841039,-71.36097
+South Carolina,Columbia,SANDHILL EXPERIMENTAL STATION,34.131262,-80.868318
+South Carolina,Greenville,Greenville ESC,34.84389511,-82.4145845
+South Carolina,North Charleston,JENKINS AVE. FIRE STATION,32.882289,-79.977538
+South Dakota,Rapid City,CREDIT UNION,44.087397,-103.273777
+South Dakota,Sioux Falls,SF-USD,43.59901,-96.78331
+Tennessee,Kingsport,,36.53480397,-82.5170779
+Tennessee,Look Rock,Great Smoky Mountains NP - Look Rock,35.63348,-83.941606
+Tennessee,Memphis,Near Road Site at Southwest Tennessee Community College,35.16126,-89.87065
+Tennessee,Nashville,East Health Center,36.20505529,-86.74471992
+Tennessee,Nashville-Davidson (Remainder),Near Road Site,36.1424,-86.7341
+Texas,Arlington,Arlington Municipal Airport,32.65637,-97.088598
+Texas,Austin,Austin North Hills Drive,30.354944,-97.761803
+Texas,Austin,Austin North Interstate 35,30.35386,-97.69166
+Texas,Baytown,Lynchburg Ferry,29.758889,-95.079444
+Texas,Beaumont,Beaumont Downtown,30.036422,-94.071061
+Texas,Channelview,Channelview,29.802707,-95.125495
+Texas,Conroe,Conroe Relocated,30.350302,-95.425128
+Texas,Corsicana,Corsicana Airport,32.031934,-96.399141
+Texas,Dallas,Dallas Hinton,32.820061,-96.860117
+Texas,Dallas,Dallas North #2,32.919206,-96.808498
+Texas,Dallas,Dallas Redbird Airport Executive,32.676451,-96.87206
+Texas,Dallas,Dallas LBJ Freeway,32.92118,-96.75355
+Texas,Deer Park,Houston Deer Park #2,29.670025,-95.128508
+Texas,Denton,Denton Airport South,33.219069,-97.196284
+Texas,Eagle Mountain,Eagle Mountain Lake,32.987891,-97.477175
+Texas,El Paso,El Paso UTEP,31.768286,-106.501243
+Texas,El Paso,El Paso Chamizal,31.765685,-106.455227
+Texas,El Paso,Ascarate Park SE,31.746775,-106.402806
+Texas,Fort Worth,Fort Worth Northwest,32.80581,-97.356529
+Texas,Fort Worth,Fort Worth California Parkway North,32.664753,-97.337917
+Texas,Fort Worth,Keller,32.922492,-97.282099
+Texas,Grapevine,Grapevine Fairway,32.98426,-97.063721
+Texas,Greenville,Greenville,33.153088,-96.115572
+Texas,Hamshire,Hamshire,29.863957,-94.317802
+Texas,Houston,Houston Aldine,29.901036,-95.326137
+Texas,Houston,Lang,29.834167,-95.489167
+Texas,Houston,Houston Bayland Park,29.695729,-95.499219
+Texas,Houston,Park Place,29.686389,-95.294722
+Texas,Houston,Houston Harvard Street,29.772915,-95.395784
+Texas,Houston,Houston East,29.767997,-95.220582
+Texas,Houston,Clinton,29.733726,-95.257593
+Texas,Houston,Houston North Loop,29.81453,-95.38769
+Texas,Houston,Houston Southwest Freeway,29.7216,-95.49265
+Texas,Italy,Italy,32.175417,-96.870189
+Texas,Karnack,Karnack,32.669001,-94.167468
+Texas,Kaufman,Kaufman,32.564968,-96.317687
+Texas,Killeen,Killeen Skylark Field,31.088002,-97.679734
+Texas,Longview,Longview,32.378696,-94.711813
+Texas,Manvel,Manvel Croix Park,29.520443,-95.392509
+Texas,Midlothian,Midlothian OFW,32.482083,-97.026899
+Texas,Nederland,Nederland 17th Street,29.979958,-94.004746
+Texas,San Antonio,San Antonio Northwest,29.51509,-98.620166
+Texas,San Antonio,Camp Bullis,29.632058,-98.564936
+Texas,San Antonio,San Antonio Interstate 35,29.529432,-98.391403
+Texas,Seabrook,Seabrook Friendship Park,29.583047,-95.015544
+Texas,Tomball,Northwest Harris County,30.039524,-95.673951
+Texas,Tyler,Tyler Airport Relocated,32.344027,-95.415754
+Texas,West Orange,West Orange,30.085263,-93.761341
+Utah,Bountiful,Bountiful Viewmont,40.902967,-111.884467
+Utah,Bountiful,Bountiful Viewmont,40.902967,-111.884467
+Utah,Brigham City,Brigham City #3,41.485007,-112.021476
+Utah,Duchesne School District,STATION LOCATED NEAR INTERSECTION OF 6000 SO & 10000 WEST,40.21677892,-110.1827417
+Utah,Enoch,Enoch,37.74743,-113.055525
+Utah,Erda,Erda,40.60055,-112.35578
+Utah,Harrisville,Harrisville,41.30361395,-111.9878709
+Utah,Herriman,Herriman #3,40.496392,-112.036298
+Utah,Hurricane,Hurricane,37.179125,-113.305096
+Utah,Jensen,,40.2062906,-109.3539319
+Utah,Lindon,Lindon,40.341389,-111.713611
+Utah,Midvale,Copper View,40.598056,-111.894167
+Utah,Moab,Moab,38.566055,-109.53716
+Utah,Murray,Near Road,40.6629611,-111.9018514
+Utah,Price,,39.59575,-110.770111
+Utah,Roosevelt,Roosevelt,40.29417803,-110.0097323
+Utah,Salt Lake City,Hawthorne,40.736389,-111.872222
+Utah,Salt Lake City,Hawthorne,40.736389,-111.872222
+Utah,Salt Lake City,ROSE PARK,40.78422,-111.931
+Utah,Salt Lake City,Utah Technical Center,40.777145,-111.945849
+Utah,Salt Lake City,Inland Port,40.807897,-112.087717
+Utah,Smithfield,Smithfield,41.842649,-111.852199
+Utah,Spanish Fork,Spanish Fork,40.136378,-111.657936
+Utah,Vernal,Vernal #4,40.46470972,-109.5614715
+Utah,Vernal,,40.05671009,-109.6881076
+Utah,Vernal,,39.86862204,-109.0973024
+Utah,Vernal,STATION NEAR INTERSECTION OF WHITEROCK CANYON RD & QURAY CANAL,40.48359832,-109.9067962
+Utah,Washakie,WASHAKIE,41.9458741,-112.233973
+Utah,West Valley City,Lake Park,40.709762,-112.00876
+Vermont,Rutland,State of Vermont District Court Parking Lot,43.608056,-72.982778
+Virginia,Arlington,Aurora Hills Visitors Center,38.8577,-77.05922
+Virginia,Ashburn,Broad Run High School,39.02473,-77.48925
+Virginia,Bermuda Hundred,Shirley Plantation,37.34438,-77.25925
+Virginia,East Highland Park,MathScience Innovation Center,37.55652,-77.40027
+Virginia,East Highland Park,MathScience Innovation Center,37.55652,-77.40027
+Virginia,Hampton,NASA Langley Research Center,37.103733,-76.3870167
+Virginia,Linville District,ROCKINGHAM CO. VDOT,38.47753,-78.81952
+Virginia,Norfolk,NOAA,36.85555,-76.30135
+Virginia,Richmond,Bryan Park,37.59088,-77.46925
+Virginia,Springfield,Springfield Near Road Site,38.76835,-77.18347
+Virginia,Vinton,East Vinton Elementary School,37.28342,-79.88452
+Virginia,Woosley,James S. Long Park,38.85287,-77.63462
+Washington,Anacortes,,48.45992798,-122.520388
+Washington,Seattle,Seattle-10th & Weller,47.597222,-122.319722
+Washington,Seattle,SEATTLE - BEACON HILL,47.568236,-122.308628
+Washington,Tacoma,Tacoma-S 36th St,47.22634,-122.46256
+Wisconsin,Milwaukee,MILWAUKEE - COLLEGE AVE. NR,42.93257,-87.93434
+Wisconsin,Milwaukee,MILWAUKEE - UWM UPARK,43.09456,-87.90144
+Wyoming,Atlantic City,South Pass,42.529999,-108.720003
+Wyoming,Big Piney,Big Piney Site #3,42.486361,-110.098861
+Wyoming,Boulder,Boulder,42.719,-109.753
+Wyoming,Brookhurst,,42.8608,-106.23586
+Wyoming,Casper,Casper Gaseous,42.82231,-106.36501
+Wyoming,Cheyenne,Cheyenne NCore,41.18222711,-104.7783342
+Wyoming,Daniel,Daniel South,42.7907,-110.0551
+Wyoming,Diamondville,Kemmerer Mobile,41.783083,-110.53788
+Wyoming,Fremont County School District,Spring Creek,43.081667,-107.549444
+Wyoming,Juel Spring,Juel Spring,42.37349916,-109.5604983
+Wyoming,Kaycee,Johnson County,43.87483,-106.50974
+Wyoming,Laramie County School District,Laramie County Mobile,41.08536,-104.52277
+Wyoming,Moxa Arch,Moxa Arch,41.750556,-109.788333
+Wyoming,Pinedale,Pinedale Gaseous,42.869824,-109.87076
+Wyoming,Riverton,W1-SAND DRAW-01,42.994444,-108.370278
+Wyoming,Sinclair,Sinclair North East (Ambient),41.79358,-107.08422
+Wyoming,Wamsutter,Wamsutter,41.67766677,-108.0248349
+Wyoming,Weston,Thunder Basin,44.6522,-105.2903
+Wyoming,Whipple Hole,Converse County Long-Term,43.101281,-105.498931
+Wyoming,Yellowstone,Yellowstone National Park - Old Faithful Snow Lodge,44.373056,-110.830833
